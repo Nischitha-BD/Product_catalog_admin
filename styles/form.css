@@ -1,0 +1,23 @@
+input, select, button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  cursor: pointer;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #005bb5;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}

@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 899,
+      "currency": "INR",
+      "sku": "WM-001",
+      "status": "draft",
+      "version": 1,
+      "createdAt": "2025-10-26T00:00:00Z",
+      "updatedAt": "2025-10-26T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "USB-C Charger",
+      "category": "Electronics",
+      "price": 1499,
+      "currency": "INR",
+      "sku": "UC-022",
+      "status": "published",
+      "version": 2,
+      "createdAt": "2025-10-26T00:00:00Z",
+      "updatedAt": "2025-10-26T00:00:00Z"
+    }
+  ]
+}
